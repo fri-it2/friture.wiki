@@ -12,3 +12,7 @@ Filtri z končnim odzivom pa nimajo povratne vezave.
 
 **Nyquist-Shannonov izrek**:
 Da lahko rekonstruiramo signal brez napake, mora biti frekvenca frekvenca vzorčenja dvakrat večja od največje frekvence, ki je vsebovana v signalu
+
+**Človek**:
+Ker s sluhom ne zaznamo sprememb v faznem spektru, je pri frekvenčni analizi dovolj, da opazujemo le amplitudni spekter.
+
