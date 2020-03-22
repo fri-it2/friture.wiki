@@ -6,7 +6,7 @@ About sound card and sampling: Average sound at PC (year 2020)card cuts signal a
 
 Imamo filtre, ki jih sestavimo iz kondenzatorjev in tuljav. Kondenzatorji in tuljave hranijo energijo in se nikoli ne izpraznijo do ničle(e^-x). Takim filtrov rečemo filtri z neskončnim odziov(FIR). (visoko prepustno sito). Imajo povratno vezavo.
 
-Filtri z končnim odzivom pa nimajo povratne vezave.
+Filtri z končnim odzivom pa nimajo povratne vezave.(IIR)
 
 [Nyquist–Shannon sampling theorem](https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem)
 
