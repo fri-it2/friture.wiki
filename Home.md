@@ -1,3 +1,3 @@
 What to do Friture
 
-* [x] develop dynamic SAMPLE_RATE
+* [ ] develop dynamic SAMPLE_RATE
