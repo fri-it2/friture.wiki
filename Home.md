@@ -1,2 +1,3 @@
 Welcome to the friture wiki!
-[] develop dynamic SAMPLE_rate
+
+ [] develop dynamic SAMPLE_rate
