@@ -9,5 +9,6 @@ Imamo filtre, ki jih sestavimo iz kondenzatorjev in tuljav. Kondenzatorji in tul
 Filtri z končnim odzivom pa nimajo povratne vezave.
 
 [Nyquist–Shannon sampling theorem](https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem)
+
 **Nyquist-Shannonov izrek**:
 Da lahko rekonstruiramo signal brez napake, mora biti frekvenca frekvenca vzorčenja dvakrat večja od največje frekvence, ki je vsebovana v signalu
