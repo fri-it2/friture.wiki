@@ -16,32 +16,10 @@ Da lahko rekonstruiramo signal brez napake, mora biti frekvenca frekvenca vzorč
 **Človek**:
 Ker s sluhom ne zaznamo sprememb v faznem spektru, je pri frekvenčni analizi dovolj, da opazujemo le amplitudni spekter, ne pa razlike v faznem sprektru
 
-
-P
-RETVORBA
-V
-FREKVEN
-Č
-NI
-PROSTOR
-¢
-Fourierjeva
- vrsta: 
-vsak periodi
-č
-en signal lahko opi
-š
-emo s kombinacijo 
-sinusnih nihanj razli
-č
-nih period (frekvenc).  
-¢
-Fourierjeva
- transformacija: 
-Fourierjevo
- analizo lahko uporabimo tudi za neperiodi
-č
-ne 
-signale, kjer predpostavimo, da je perioda neskon
-č
-na. 
+**Pretvorba v frekvenčni prostor**
+* Fourierjeva vrsta: 
+vsak periodičen signal lahko opišemo s kombinacijo 
+sinusnih nihanj različnih period (frekvenc).  
+* Fourierjeva transformacija: Fourierjevo
+ analizo lahko uporabimo tudi za neperiodične 
+signale, kjer predpostavimo, da je perioda neskončna. 
