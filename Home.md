@@ -1,3 +1,3 @@
-Welcome to the friture wiki!
+What to do
 
  * [] develop dynamic SAMPLE_rate
