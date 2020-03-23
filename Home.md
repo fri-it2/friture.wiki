@@ -12,7 +12,7 @@ Filtri z končnim odzivom pa nimajo povratne vezave.(IIR)
 [Nyquist–Shannon sampling theorem](https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem)
 
 **Nyquist-Shannonov izrek**:
-Da lahko rekonstruiramo signal brez napake, mora biti frekvenca frekvenca vzorčenja dvakrat večja od največje frekvence, ki je vsebovana v signalu
+Da lahko rekonstruiramo signal brez napake, mora biti frekvenca frekvenca vzorčenja dvakrat večja od največje frekvence, ki je vsebovana v signalu. Če je frekvenca višja, vidimo odboje.
 
 **Človek**:
 Ker s sluhom ne zaznamo sprememb v faznem spektru, je pri frekvenčni analizi dovolj, da opazujemo le amplitudni spekter, ne pa razlike v faznem sprektru. Informacijo v zvoku ‘nosi’ le amplitudni spekter.
