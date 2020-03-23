@@ -23,7 +23,8 @@ sinusnih nihanj različnih period (frekvenc).
 * Fourierjeva transformacija: Fourierjevo
  analizo lahko uporabimo tudi za neperiodične 
 signale, kjer predpostavimo, da je perioda neskončna. 
- **Kako sprogramiram Fourierjeva transformacijo(FFT)**
+ 
+**Kako sprogramiram Fourierjeva transformacijo(FFT)**
 * okno(ima)
 * FFT naredi na svojem vhodu: vzame končno število vzorcev
 * povprečenje
