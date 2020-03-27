@@ -3,6 +3,7 @@
 * [ ] [develop dynamic `SAMPLING_RATE`](https://github.com/fri-it2/friture/blob/master/friture/audiobackend.py)
 * [ ] kakšen učinek ima izbira okna (windows Hahn ,...)-window
 * [ ] the highest sample rate 192 kHz (how recognize)
+
 About sound card and sampling: Average sound at PC (year 2020)card cuts signal at 20kHz on other side not not allow sampling over 48kHz.
 
 Imamo filtre, ki jih sestavimo iz kondenzatorjev in tuljav. Kondenzatorji in tuljave hranijo energijo in se nikoli ne izpraznijo do ničle(e^-x). Takim filtrov rečemo filtri z neskončnim odziov(FIR). (visoko prepustno sito). Imajo povratno vezavo.
