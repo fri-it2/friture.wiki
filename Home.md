@@ -48,4 +48,5 @@ signale, kjer predpostavimo, da je perioda neskončna.
 >>> plt.show()
 
 ```
+[Play and recording sound in python](https://realpython.com/playing-and-recording-sound-python/)
 
