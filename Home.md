@@ -30,3 +30,22 @@ signale, kjer predpostavimo, da je perioda neskončna.
 * FFT naredi na svojem vhodu: vzame končno število vzorcev
 * povprečenje
 
+```
+>>> from scipy.io.wavfile import write
+>>> import sounddevice as sd
+
+>>> fs = 5000
+>>> myrecord1= sd.rec(int(second * fs),samplerate=fs, channels=1)
+>>> sd.wait()
+>>> plt.plot(myrecord1)
+[<matplotlib.lines.Line2D object at 0x7fcf79282c10>]
+>>> plt.show()
+>>> fs = 192000
+>>> myrecord1= sd.rec(int(second * fs),samplerate=fs, channels=1)
+>>> sd.wait()
+>>> plt.plot(myrecord1)
+[<matplotlib.lines.Line2D object at 0x7fcf791cc0d0>]
+>>> plt.show()
+
+```
+
