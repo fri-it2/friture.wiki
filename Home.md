@@ -50,4 +50,4 @@ signale, kjer predpostavimo, da je perioda neskončna.
 
 ```
 [Play and recording sound in python](https://realpython.com/playing-and-recording-sound-python/)
-
+https://medium.com/quick-code/python-audio-spectrum-analyser-6a3c54ad950
